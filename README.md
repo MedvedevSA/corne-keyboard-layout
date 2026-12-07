@@ -21,4 +21,3 @@ and "corne_peripheral_right-nice_nano_v2-zmk.uf2" for the right part
 ![4](https://github.com/user-attachments/assets/a1ee32d1-a46f-4f6a-96d6-5a29b6c54569)
 
 ![5](https://github.com/user-attachments/assets/eda87411-e599-4773-a147-10708c871826)
-
