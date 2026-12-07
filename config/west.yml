@@ -5,6 +5,7 @@ manifest:
   projects:
     - name: zmk
       remote: zmkfirmware
+      # pinned: main renamed boards (nice_nano_v2 -> nice_nano/nrf52840/zmk)
       revision: v0.3.0
       import: app/west.yml
   self:
